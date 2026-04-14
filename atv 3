@@ -1,0 +1,33 @@
+public class Censor {
+
+    public boolean censurar(String texto) {
+        
+    
+        if (texto.contains("guerra")) {
+            return true;
+        }
+        
+        if (texto.contains("ataque")) {
+            return true;
+        }
+        
+        if (texto.contains("bomba")) {
+            return true;
+        }
+        
+        if (texto.contains("aniquilar")) {
+            return true;
+        }
+        
+        if (texto.contains("aniquilação")) {
+            return true;
+        }
+        
+        if (texto.contains("aniquilado")) {
+            return true;
+        }
+
+       
+        return false;
+    }
+}
