@@ -1,0 +1,44 @@
+public class Robo {
+
+    String nome;
+    Ponto posicao; 
+
+
+    public Robo(String nomeEscolhido, Ponto pontoInicial) {
+        nome = nomeEscolhido;
+        posicao = pontoInicial;
+    }
+
+    public Robo() {
+        nome = "Robô Padrão";
+        posicao = new Ponto(); 
+    }
+
+
+    public void andarDireita() {
+        posicao.x = posicao.x + 1;
+    }
+
+    public void andarEsquerda() {
+        posicao.x = posicao.x - 1;
+    }
+
+    public void andarCima() {
+        posicao.y = posicao.y + 1;
+    }
+
+    public void andarBaixo() {
+        posicao.y = posicao.y - 1;
+    }
+
+
+    public void teletransportar(double novoX, double novoY) {
+        posicao.x = novoX;
+        posicao.y = novoY;
+    }
+
+
+    public String informarPosicao() {
+        return "O robô " + nome + " está na coordenada (X: " + posicao.x + ", Y: " + posicao.y + ")";
+    }
+}
