@@ -1,0 +1,18 @@
+public class Ponto {
+
+    
+    double x;
+    double y;
+
+    
+    public Ponto() {
+        x = 0.0;
+        y = 0.0;
+    }
+
+   
+    public Ponto(double valorX, double valorY) {
+        x = valorX;
+        y = valorY;
+    }
+}
